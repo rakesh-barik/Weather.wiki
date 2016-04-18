@@ -21,6 +21,6 @@ Testing:
 3. Use Roboelectrics
 4. Use stetho(if possible)
 
-
+* #perfMatters
 
 
